@@ -1,0 +1,8 @@
+@Configuration
+public class AppConfig {
+
+    @Bean(name = "googleRestTemplate")
+    public RestTemplate googleRestTemplate() {
+        return new RestTemplate();
+    }
+}
