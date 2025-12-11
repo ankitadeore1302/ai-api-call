@@ -9,7 +9,7 @@ public class DemoApplication {
 
     public static void main(String[] args) {
         SpringApplication.run(DemoApplication.class, args);
-        System.out.println("hello");
+        System.out.println("hello there");
         System.out.print("just adding to test");
     }
 
